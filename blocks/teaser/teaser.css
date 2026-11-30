@@ -1,0 +1,31 @@
+.teaser {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.teaser img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.teaser .teaser-content h2,
+.teaser .teaser-content h3 {
+  margin-top: 0;
+}
+
+@media (width >= 900px) {
+  .teaser.teaser-has-media {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.teaser.compact {
+  gap: 1rem;
+}
+
+.teaser.compact .teaser-content {
+  font-size: var(--body-font-size-s);
+}
